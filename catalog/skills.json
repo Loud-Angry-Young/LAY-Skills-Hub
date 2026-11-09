@@ -411,6 +411,51 @@
       "url": ""
     },
     {
+      "id": "lay-crafting-explainer-journeys",
+      "name": "crafting-explainer-journeys",
+      "description": "Crafts one-take spatial journey explainer videos and interactive product walkthroughs across an expansive multi-station canvas: establishes an unbreaking camera trajectory tracking a hero carrier element through sequential workflow stations, triggers reactive micro-animations at each milestone, executes a climactic zoom-out revealing the complete systemic architecture, and enforces strict typographic readability. Adapts viewport constraints and typographic floors to the project resolution and orientation. Use this skill when: structuring an explainer video, product walkthrough, system journey, or multi-step portfolio showcase using a continuous spatial canvas. Do NOT use this skill when: authoring low-level GSAP code (use authoring-gsap-timelines) or performing automated render QA (use verifying-video-quality-gates).",
+      "source": "local",
+      "path": "refactored_skills/design/crafting-explainer-journeys/SKILL.md",
+      "kind": "skill",
+      "categories": [
+        "design"
+      ],
+      "version": "refactored",
+      "commit": "content-cc9d94a4e235",
+      "sha256": "cc9d94a4e235401ef8a21a0d3e97803fb980892b9b9f5281a7873a264fbf4f08",
+      "url": ""
+    },
+    {
+      "id": "lay-designing-cinematic-audio",
+      "name": "designing-cinematic-audio",
+      "description": "Designs cinematic soundscapes, rhythmic audio cue maps, and tactile SFX placement for video productions and interactive interfaces: aligns audio cues precisely to music beat grids and transient peaks, assigns single authentic acoustic textures per key visual impact (curated from high-fidelity libraries such as LAY Dark Luxury Sound Library), adheres to project-configurable loudness standards (web, institutional, or broadcast) with true peak control, zero DC offset, micro-fades, and mandates human perceptual listening reviews. Use this skill when: planning, placing, or refining sound effects, building audio cue sheets, mixing voice/music/SFX, or auditing audiovisual synchronization. Do NOT use this skill when: executing automated loudness analysis scripts (use verifying-video-quality-gates) or designing visual layouts (use directing-cinematic-motion).",
+      "source": "local",
+      "path": "refactored_skills/design/designing-cinematic-audio/SKILL.md",
+      "kind": "skill",
+      "categories": [
+        "design"
+      ],
+      "version": "refactored",
+      "commit": "content-d354598dd739",
+      "sha256": "d354598dd739562b5a1c514487340728ff0d5692ae8573ae5a46051a070fc843",
+      "url": ""
+    },
+    {
+      "id": "lay-directing-cinematic-motion",
+      "name": "directing-cinematic-motion",
+      "description": "Directs cinematic motion, scene transitions, and visual continuity for video compositions and animated brand interfaces: enforces continuous motion vectors (cut-the-curve), carrier elements across scene seams, physics-based acceleration on exits with sharp deceleration landings (4-8 frames), arrival via vector unmasking or slight oversize instead of raw opacity fades, and bans unmotivated crossfades or idle floating loops while supporting reduced-motion. Distinguishes strict physical continuity invariants from project-specific aesthetic pacing. Use this skill when: planning or directing scene transitions, motion continuity, animation timing, camera cuts, or choreography in video compositions or high-end UI animations. Do NOT use this skill when: authoring low-level GSAP tween code (use authoring-gsap-timelines) or checking rendered video artifacts (use verifying-video-quality-gates).",
+      "source": "local",
+      "path": "refactored_skills/design/directing-cinematic-motion/SKILL.md",
+      "kind": "skill",
+      "categories": [
+        "design"
+      ],
+      "version": "refactored",
+      "commit": "content-32486c3bd195",
+      "sha256": "32486c3bd1955806af73687be3809ea50ea16a34fcd88e4f4ec5bf4fe60e27d2",
+      "url": ""
+    },
+    {
       "id": "lay-generating-brandkit-identities",
       "name": "generating-brandkit-identities",
       "description": "Generates complete brand-kit identities following agency-grade design standards: monogram meaning, metaphor fusion, calibrated palettes, negative space, typography pairings, and vector assets. Use this skill when: designing brand identities, monograms, logos, or brand systems from scratch. Do NOT use this skill when: writing marketing copy (use authoring-specifications-first) or generating single UI components (use engineering-frontend-interfaces).",
@@ -1084,6 +1129,21 @@
       "url": ""
     },
     {
+      "id": "lay-authoring-gsap-timelines",
+      "name": "authoring-gsap-timelines",
+      "description": "Authors robust, high-performance, and deterministic GSAP timelines and tweens for seekable video rendering engines (HyperFrames) and responsive web interfaces: enforces paused deterministic timelines, strict transform and opacity animations (avoiding layout reflows), proper tween sequencing with position parameters and semantic labels, conflict handling with overwrite protection, and clean lifecycle management with gsap.matchMedia for reduced-motion. Use this skill when: writing or refactoring GSAP animation code, building frame-deterministic timelines for video generation, or sequencing multi-step UI choreography. Do NOT use this skill when: designing high-level scene storyboards and motion physics (use directing-cinematic-motion) or styling editorial AIDA landing pages (use engineering-gsap-motion-uis).",
+      "source": "local",
+      "path": "refactored_skills/frontend/authoring-gsap-timelines/SKILL.md",
+      "kind": "skill",
+      "categories": [
+        "design"
+      ],
+      "version": "refactored",
+      "commit": "content-632d12336a62",
+      "sha256": "632d12336a622c8905cf53381fe9f163779f817286d64ef47c60904b44317ef7",
+      "url": ""
+    },
+    {
       "id": "lay-authoring-stitch-design-systems",
       "name": "authoring-stitch-design-systems",
       "description": "Generates semantic DESIGN.md files for Google Stitch that enforce premium, anti-generic UI standards: strict typography, calibrated color, asymmetric layouts, perpetual micro-motion and hardware-accelerated performance. Use this skill when: producing a DESIGN.md design system for Stitch screen generation. Do NOT use this skill when: the target is not Stitch or the task is implementing code directly (use engineering-frontend-interfaces).",
@@ -1474,6 +1534,21 @@
       "version": "refactored",
       "commit": "content-9ba8921c0e3a",
       "sha256": "9ba8921c0e3a7e6c2c525e2463a1031e3e3c138b89ae2b8fb4acd3d96c5275c9",
+      "url": ""
+    },
+    {
+      "id": "lay-verifying-video-quality-gates",
+      "name": "verifying-video-quality-gates",
+      "description": "Executes comprehensive post-render quality assurance gates (G0 to G5) on generated video files (MP4) and seekable animation templates: verifies render existence and duration (G0), viewport geometry and container margins against project budgets (G1), absence of black or frozen frames (G2), project-configurable audio loudness, peak compliance, and cue sync (G3), typographic hierarchy and anti-slop legibility (G4), and compiles frame contact sheets and high-resolution transition captures for human inspection (G5). Use this skill when: auditing, testing, or gating a rendered video file, validating HyperFrames export artifacts, verifying audio mix metrics, or compiling evidence sheets for artistic review. Do NOT use this skill when: testing React web components with Playwright (use automating-browser-tests) or designing sound cues (use designing-cinematic-audio).",
+      "source": "local",
+      "path": "refactored_skills/qa/verifying-video-quality-gates/SKILL.md",
+      "kind": "skill",
+      "categories": [
+        "testes"
+      ],
+      "version": "refactored",
+      "commit": "content-fab2603c6cf2",
+      "sha256": "fab2603c6cf275a36db8def35d1777697300934cdeb3b2d49f7ce1be1e4c8d8f",
       "url": ""
     },
     {

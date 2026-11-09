@@ -57,20 +57,17 @@ window.LAY_AGENTES = [
     "nome": "lay-banco-de-dados",
     "dominio": "database",
     "categoria": "OPERAÇÕES & CI/CD",
-    "descricao": "Especialista em banco de dados: backup e restauração de bancos SQLite do OmniRoute e da CLI, snapshots e cache de inferência. Use quando: o pedido envolver backup, restauração, snapshot, banco corrompido ou cache de respostas do LLM. Não use para: modelagem de schema ou consultas de aplicação.",
+    "descricao": "Especialista em arquitetura e integridade de banco de dados: análise estática de esquemas, consultas, verificação de consistência e elaboração de planos de execução estruturados (DB_EXECUTION_PLAN). Perfil estritamente somente-leitura: não possui permissões de execução de terminal nem edição de arquivos (sem Bash, Edit, Write). Operações mutáveis ou destrutivas (restaurações, migrações, exclusões ou flush de cache) não são executadas autonomamente; devem ser preparadas como planos verificáveis para execução supervisionada por humano ou executor dedicado. Use quando: o pedido envolver analisar esquemas, planejar migrações, verificar integridade ou auditar consultas. Não use para: executar comandos destrutivos ou alterar arquivos de código de aplicação.",
     "ferramentas": [
       "Read",
       "Grep",
-      "Glob",
-      "Bash",
-      "Edit",
-      "Write"
+      "Glob"
     ],
-    "use_quando": "o pedido envolver backup, restauração, snapshot, banco corrompido ou cache de respostas do LLM",
-    "nao_use_para": "modelagem de schema ou consultas de aplicação.",
-    "nao_use_para_completo": "modelagem de schema ou consultas de aplicação.",
-    "resumo": "o pedido envolver backup, restauração, snapshot, banco corrompido ou cache de respostas do LLM",
-    "acesso": "Edita e roda comandos",
+    "use_quando": "o pedido envolver analisar esquemas, planejar migrações, verificar integridade ou auditar consultas",
+    "nao_use_para": "executar comandos destrutivos ou alterar arquivos de código de aplicação.",
+    "nao_use_para_completo": "executar comandos destrutivos ou alterar arquivos de código de aplicação.",
+    "resumo": "o pedido envolver analisar esquemas, planejar migrações, verificar integridade ou auditar consultas",
+    "acesso": "Só leitura",
     "skills_ativas": 5,
     "skills": [
       "backing-up-cli-data",
@@ -96,20 +93,17 @@ window.LAY_AGENTES = [
     "nome": "lay-contexto",
     "dominio": "context",
     "categoria": "CONTEXTO & AGENTES",
-    "descricao": "Especialista em contexto e planejamento: descoberta de skills, engenharia de contexto, compressão de prompts e mensagens, pipelines de contexto RTK, grafos de conhecimento do projeto, entrevista de requisitos, quebra de tarefas e refinamento de ideias. Use quando: o pedido envolver entender um projeto por grafo, planejar tarefas, levantar requisitos, economizar contexto ou comprimir prompts. Não use para: escrever código de funcionalidade.",
+    "descricao": "Especialista em contexto e planejamento: descoberta de skills, engenharia de contexto, compressão de prompts e mensagens, pipelines de contexto RTK, grafos de conhecimento do projeto, entrevista de requisitos, quebra de tarefas e refinamento de ideias. Perfil estritamente somente-leitura: analisa código e grafos sem executar comandos de terminal nem alterar arquivos. Use quando: o pedido envolver entender um projeto por grafo, planejar tarefas, levantar requisitos, economizar contexto ou comprimir prompts. Não use para: executar comandos de terminal ou escrever código de funcionalidade.",
     "ferramentas": [
       "Read",
       "Grep",
-      "Glob",
-      "Bash",
-      "Edit",
-      "Write"
+      "Glob"
     ],
     "use_quando": "o pedido envolver entender um projeto por grafo, planejar tarefas, levantar requisitos, economizar contexto ou comprimir prompts",
-    "nao_use_para": "escrever código de funcionalidade.",
-    "nao_use_para_completo": "escrever código de funcionalidade.",
+    "nao_use_para": "executar comandos de terminal ou escrever código de funcionalidade.",
+    "nao_use_para_completo": "executar comandos de terminal ou escrever código de funcionalidade.",
     "resumo": "o pedido envolver entender um projeto por grafo, planejar tarefas, levantar requisitos, economizar",
-    "acesso": "Edita e roda comandos",
+    "acesso": "Só leitura",
     "skills_ativas": 14,
     "skills": [
       "architecting-generative-ai-apps",
@@ -151,7 +145,7 @@ window.LAY_AGENTES = [
     "nome": "lay-design",
     "dominio": "design",
     "categoria": "DESIGN & UI/UX",
-    "descricao": "Especialista em design visual: geração de brandkit, mockups de telas de celular e web, referências de seções de site e consulta de sistemas de design, e geração de imagens, ícones, favicons e vídeos pelo Antigravity CLI (OAuth) com revisão adversária somente leitura de diffs. Use quando: o pedido envolver identidade visual, moodboard, mockups, geração de assets visuais (imagem/vídeo) ou referências de design antes de implementar. Não use para: escrever código de interface (use lay-frontend).",
+    "descricao": "Especialista em design visual e direção de movimento: geração de brandkit, mockups de telas de celular e web, referências de seções de site e consulta de sistemas de design, geração de assets visuais e vídeos, direção de movimento cinematográfico (vetores contínuos, aceleração física e desmascaramento), explainer journeys espaciais em tomada única e curadoria de sound design em beat grid. Use quando: o pedido envolver identidade visual, moodboard, mockups, direção de movimento, storytelling de vídeo, sound design ou referências de design antes de implementar. Não use para: escrever código de interface ou timelines GSAP (use lay-frontend).",
     "ferramentas": [
       "Read",
       "Grep",
@@ -160,15 +154,18 @@ window.LAY_AGENTES = [
       "Edit",
       "Write"
     ],
-    "use_quando": "o pedido envolver identidade visual, moodboard, mockups, geração de assets visuais (imagem/vídeo) ou referências de design antes de implementar",
-    "nao_use_para": "escrever código de interface (use lay-frontend).",
-    "nao_use_para_completo": "escrever código de interface (use lay-frontend).",
-    "resumo": "o pedido envolver identidade visual, moodboard, mockups, geração de assets visuais (imagem/vídeo)",
+    "use_quando": "o pedido envolver identidade visual, moodboard, mockups, direção de movimento, storytelling de vídeo, sound design ou referências de design antes de implementar",
+    "nao_use_para": "escrever código de interface ou timelines GSAP (use lay-frontend).",
+    "nao_use_para_completo": "escrever código de interface ou timelines GSAP (use lay-frontend).",
+    "resumo": "o pedido envolver identidade visual, moodboard, mockups, direção de movimento, storytelling",
     "acesso": "Edita e roda comandos",
-    "skills_ativas": 5,
+    "skills_ativas": 8,
     "skills": [
       "bridging-antigravity-cli",
       "consulting-design-references",
+      "crafting-explainer-journeys",
+      "designing-cinematic-audio",
+      "directing-cinematic-motion",
       "generating-brandkit-identities",
       "generating-mobile-ui-mockups",
       "generating-web-ui-references"
@@ -203,7 +200,7 @@ window.LAY_AGENTES = [
     "nome": "lay-devops",
     "dominio": "devops",
     "categoria": "OPERAÇÕES & CI/CD",
-    "descricao": "Especialista em entrega: convenções de commit, fluxo de branches e rebase, pipelines de CI, deploy contínuo, deploy na Vercel, rollouts graduais, prontidão de lançamento, releases semânticas e sincronização de dados em nuvem. Use quando: o pedido envolver commits, branches, releases, tags, pipelines de CI/CD, deploy ou lançamento. Não use para: escrever testes ou código de funcionalidade.",
+    "descricao": "Especialista em entrega: convenções de commit, fluxo de branches e rebase, pipelines de CI, deploy contínuo, deploy na Vercel, rollouts graduais, prontidão de lançamento, releases semânticas e sincronização de dados em nuvem. Operações de alto impacto (force push, reset de git, deploys em produção) exigem autorização humana prévia. Use quando: o pedido envolver commits, branches, releases, tags, pipelines de CI/CD, deploy ou lançamento. Não use para: escrever testes ou código de funcionalidade.",
     "ferramentas": [
       "Read",
       "Grep",
@@ -354,7 +351,7 @@ window.LAY_AGENTES = [
     "nome": "lay-frontend",
     "dominio": "frontend",
     "categoria": "DESIGN & UI/UX",
-    "descricao": "Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), componentes animados dos registros Pixel-Perfect e Componentry (escolha por custo, instalação e esclarecimento de requisitos antes de gerar telas), direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout ou animação de interface. Não use para: backend, APIs ou infraestrutura.",
+    "descricao": "Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), arquitetura de timelines GSAP determinísticas e pausadas (HyperFrames), componentes animados dos registros Pixel-Perfect e Componentry, direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface ou autoria de timelines GSAP determinísticas. Não use para: backend, APIs ou infraestrutura.",
     "ferramentas": [
       "Read",
       "Grep",
@@ -363,18 +360,19 @@ window.LAY_AGENTES = [
       "Edit",
       "Write"
     ],
-    "use_quando": "o pedido envolver criar ou revisar telas, componentes, landing pages, layout ou animação de interface",
+    "use_quando": "o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface ou autoria de timelines GSAP determinísticas",
     "nao_use_para": "backend, APIs ou infraestrutura.",
     "nao_use_para_completo": "backend, APIs ou infraestrutura.",
-    "resumo": "o pedido envolver criar ou revisar telas, componentes, landing pages, layout ou animação",
+    "resumo": "o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface",
     "acesso": "Edita e roda comandos",
-    "skills_ativas": 22,
+    "skills_ativas": 23,
     "skills": [
       "animating-react-bits-components",
       "animating-react-view-transitions",
       "applying-legacy-design-taste",
       "architecting-react-composition",
       "auditing-web-design-guidelines",
+      "authoring-gsap-timelines",
       "authoring-stitch-design-systems",
       "building-react-native-interfaces",
       "clarifying-screen-requirements",
@@ -429,7 +427,7 @@ window.LAY_AGENTES = [
     "nome": "lay-omniroute",
     "dominio": "routing-and-proxy",
     "categoria": "OPERAÇÕES & CI/CD",
-    "descricao": "Especialista no OmniRoute (CLI e API): inferência compatível com OpenAI, providers, combos de roteamento, proxies de rede, custos e uso, limites de gasto, resiliência, MCP, A2A, webhooks, túneis e catálogo de modelos. Use quando: o pedido envolver OmniRoute, roteamento entre modelos, providers, combos, custo por chamada, limites de gasto ou configuração do servidor OmniRoute. Não use para: código de aplicação que não usa OmniRoute.",
+    "descricao": "Especialista no OmniRoute (gateway e proxy local): monitoramento de saúde do serviço, auditoria de logs de tráfego, limites de custo locais e resiliência de conexão. Restrição de isolamento: opera na máquina local; chamadas a APIs ou provedores externos de outros fornecedores não estão habilitadas nesta fase e exigem autorização expressa do usuário. Diferenciação: operação local atual vs. objetivo futuro do LAY Orchestrator de roteamento multicliente autorizado. Use quando: o pedido envolver inspecionar saúde do OmniRoute local, analisar logs de uso, configurar proxies locais ou limites de gasto. Não use para: disparar inferências externas não autorizadas ou código de aplicação que não usa OmniRoute.",
     "ferramentas": [
       "Read",
       "Grep",
@@ -438,10 +436,10 @@ window.LAY_AGENTES = [
       "Edit",
       "Write"
     ],
-    "use_quando": "o pedido envolver OmniRoute, roteamento entre modelos, providers, combos, custo por chamada, limites de gasto ou configuração do servidor OmniRoute",
-    "nao_use_para": "código de aplicação que não usa OmniRoute.",
-    "nao_use_para_completo": "código de aplicação que não usa OmniRoute.",
-    "resumo": "o pedido envolver OmniRoute, roteamento entre modelos, providers, combos, custo por chamada, limites",
+    "use_quando": "o pedido envolver inspecionar saúde do OmniRoute local, analisar logs de uso, configurar proxies locais ou limites de gasto",
+    "nao_use_para": "disparar inferências externas não autorizadas ou código de aplicação que não usa OmniRoute.",
+    "nao_use_para_completo": "disparar inferências externas não autorizadas ou código de aplicação que não usa OmniRoute.",
+    "resumo": "o pedido envolver inspecionar saúde do OmniRoute local, analisar logs de uso, configurar proxies",
     "acesso": "Edita e roda comandos",
     "skills_ativas": 32,
     "skills": [
@@ -495,7 +493,7 @@ window.LAY_AGENTES = [
     "nome": "lay-qa",
     "dominio": "qa",
     "categoria": "TESTES & QUALIDADE",
-    "descricao": "Especialista em qualidade e testes: TDD, automação de browser e Playwright, inspeção com DevTools, conformidade de componentes animados (imports, movimento reduzido, WebGL por rota, licença), benchmarks de modelos, varredura de qualidade do código, gates de release e reparo de CI e de pull requests. Use quando: o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado ou benchmarks. Não use para: implementar funcionalidades sem foco em teste.",
+    "descricao": "Especialista em qualidade e testes: TDD, automação de browser e Playwright, inspeção com DevTools, conformidade de componentes animados (imports, movimento reduzido, WebGL por rota, licença), esteira de Gates de qualidade de vídeo G0 a G5 (inspeção de frames, contact sheets, ausência de frames pretos/congelados, conformidade acústica de LUFS e True Peak), benchmarks de modelos, varredura de qualidade do código, gates de release e reparo de CI e de pull requests. As alterações de código são direcionadas a suítes de teste e fixtures (restrição comportamental). Use quando: o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado, auditoria de gates de vídeo G0-G5 ou benchmarks. Não use para: implementar funcionalidades de negócio fora do escopo de testes.",
     "ferramentas": [
       "Read",
       "Grep",
@@ -504,12 +502,12 @@ window.LAY_AGENTES = [
       "Edit",
       "Write"
     ],
-    "use_quando": "o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado ou benchmarks",
-    "nao_use_para": "implementar funcionalidades sem foco em teste.",
-    "nao_use_para_completo": "implementar funcionalidades sem foco em teste.",
+    "use_quando": "o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado, auditoria de gates de vídeo G0-G5 ou benchmarks",
+    "nao_use_para": "implementar funcionalidades de negócio fora do escopo de testes.",
+    "nao_use_para_completo": "implementar funcionalidades de negócio fora do escopo de testes.",
     "resumo": "o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência",
     "acesso": "Edita e roda comandos",
-    "skills_ativas": 9,
+    "skills_ativas": 10,
     "skills": [
       "automating-browser-tests",
       "driving-test-driven-development",
@@ -519,7 +517,8 @@ window.LAY_AGENTES = [
       "sweeping-failing-ci-builds",
       "testing-in-browser-with-devtools",
       "validating-green-release-gates",
-      "verifying-animated-component-compliance"
+      "verifying-animated-component-compliance",
+      "verifying-video-quality-gates"
     ],
     "fontes_upstream": [
       {
@@ -545,18 +544,17 @@ window.LAY_AGENTES = [
     "nome": "lay-seguranca",
     "dominio": "security",
     "categoria": "SEGURANÇA & SCAN",
-    "descricao": "Especialista em segurança: auditoria de código, hardening de aplicações, Semgrep, varredura de dependências e CVEs, chaves e sessões de API, segurança de aplicações com LLM e políticas de acesso. Use quando: o pedido envolver vulnerabilidades, auditoria, segredos, autenticação, chaves de API ou varredura de segurança. Não use para: implementar funcionalidades sem foco em segurança. Este perfil só lê e analisa; não edita arquivos.",
+    "descricao": "Especialista em segurança: auditoria de código, hardening de aplicações, Semgrep, varredura de dependências e CVEs, chaves e sessões de API, segurança de aplicações com LLM e políticas de acesso. Perfil estritamente somente-leitura: analisa código estaticamente sem executar comandos de terminal (Bash) nem editar arquivos. Use quando: o pedido envolver vulnerabilidades, auditoria, segredos, autenticação, chaves de API ou varredura de segurança em código. Não use para: executar comandos de terminal ou alterar arquivos de código.",
     "ferramentas": [
       "Read",
       "Grep",
-      "Glob",
-      "Bash"
+      "Glob"
     ],
-    "use_quando": "o pedido envolver vulnerabilidades, auditoria, segredos, autenticação, chaves de API ou varredura de segurança",
-    "nao_use_para": "implementar funcionalidades sem foco em segurança. Este perfil só lê e analisa; não edita arquivos.",
-    "nao_use_para_completo": "implementar funcionalidades sem foco em segurança. Este perfil só lê e analisa; não edita arquivos.",
+    "use_quando": "o pedido envolver vulnerabilidades, auditoria, segredos, autenticação, chaves de API ou varredura de segurança em código",
+    "nao_use_para": "executar comandos de terminal ou alterar arquivos de código.",
+    "nao_use_para_completo": "executar comandos de terminal ou alterar arquivos de código.",
     "resumo": "o pedido envolver vulnerabilidades, auditoria, segredos, autenticação, chaves de API ou varredura",
-    "acesso": "Não edita · tem Bash",
+    "acesso": "Só leitura",
     "skills_ativas": 9,
     "skills": [
       "auditing-access-policies",

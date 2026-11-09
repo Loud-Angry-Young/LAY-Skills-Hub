@@ -1,4 +1,4 @@
-// LAY SKILLS HUB - GENERATED DATASET (138 SKILLS)
+// LAY SKILLS HUB - GENERATED DATASET (143 SKILLS)
 window.LAY_SKILLS = [
   {
     "id": "lay-architecting-generative-ai-apps",
@@ -427,6 +427,25 @@ window.LAY_SKILLS = [
     "kind": "skill"
   },
   {
+    "id": "lay-authoring-gsap-timelines",
+    "name": "authoring-gsap-timelines",
+    "source": "local",
+    "author": "LAY® Core Ecosystem",
+    "sourceTitle": "LAY Core Skills",
+    "sourceUrl": "https://github.com/Lound-Angry-Young/LAY-Skills-Hub",
+    "sourceAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2307080b' stroke='%2300f0ff' stroke-width='4'/><path d='M55 15 L25 55 L48 55 L42 85 L75 45 L52 45 Z' fill='%2300f0ff'/></svg>",
+    "sourceIcon": "⚡",
+    "sourceBadge": "LAY® Native",
+    "sourceDesc": "Habilidades centrais para orquestração de IA, diagnóstico técnico, automação 3D e comunicação sintética Caveman.",
+    "categories": [
+      "design"
+    ],
+    "version": "refactored",
+    "commit": "content-",
+    "description": "Authors robust, high-performance, and deterministic GSAP timelines and tweens for seekable video rendering engines (HyperFrames) and responsive web interfaces: enforces paused deterministic timelines, strict transform and opacity animations (avoiding layout reflows), proper tween sequencing with position parameters and semantic labels, conflict handling with overwrite protection, and clean lifecycle management with gsap.matchMedia for reduced-motion. Use this skill when: writing or refactoring GSAP animation code, building frame-deterministic timelines for video generation, or sequencing multi-step UI choreography. Do NOT use this skill when: designing high-level scene storyboards and motion physics (use directing-cinematic-motion) or styling editorial AIDA landing pages (use engineering-gsap-motion-uis).",
+    "kind": "skill"
+  },
+  {
     "id": "lay-authoring-stitch-design-systems",
     "name": "authoring-stitch-design-systems",
     "source": "leonxlnx--taste-skill",
@@ -579,6 +598,25 @@ window.LAY_SKILLS = [
     "kind": "skill"
   },
   {
+    "id": "lay-crafting-explainer-journeys",
+    "name": "crafting-explainer-journeys",
+    "source": "local",
+    "author": "LAY® Core Ecosystem",
+    "sourceTitle": "LAY Core Skills",
+    "sourceUrl": "https://github.com/Lound-Angry-Young/LAY-Skills-Hub",
+    "sourceAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2307080b' stroke='%2300f0ff' stroke-width='4'/><path d='M55 15 L25 55 L48 55 L42 85 L75 45 L52 45 Z' fill='%2300f0ff'/></svg>",
+    "sourceIcon": "⚡",
+    "sourceBadge": "LAY® Native",
+    "sourceDesc": "Habilidades centrais para orquestração de IA, diagnóstico técnico, automação 3D e comunicação sintética Caveman.",
+    "categories": [
+      "design"
+    ],
+    "version": "refactored",
+    "commit": "content-",
+    "description": "Crafts one-take spatial journey explainer videos and interactive product walkthroughs across an expansive multi-station canvas: establishes an unbreaking camera trajectory tracking a hero carrier element through sequential workflow stations, triggers reactive micro-animations at each milestone, executes a climactic zoom-out revealing the complete systemic architecture, and enforces strict typographic readability. Adapts viewport constraints and typographic floors to the project resolution and orientation. Use this skill when: structuring an explainer video, product walkthrough, system journey, or multi-step portfolio showcase using a continuous spatial canvas. Do NOT use this skill when: authoring low-level GSAP code (use authoring-gsap-timelines) or performing automated render QA (use verifying-video-quality-gates).",
+    "kind": "skill"
+  },
+  {
     "id": "lay-crafting-high-end-visuals",
     "name": "crafting-high-end-visuals",
     "source": "leonxlnx--taste-skill",
@@ -618,6 +656,25 @@ window.LAY_SKILLS = [
     "kind": "skill"
   },
   {
+    "id": "lay-designing-cinematic-audio",
+    "name": "designing-cinematic-audio",
+    "source": "local",
+    "author": "LAY® Core Ecosystem",
+    "sourceTitle": "LAY Core Skills",
+    "sourceUrl": "https://github.com/Lound-Angry-Young/LAY-Skills-Hub",
+    "sourceAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2307080b' stroke='%2300f0ff' stroke-width='4'/><path d='M55 15 L25 55 L48 55 L42 85 L75 45 L52 45 Z' fill='%2300f0ff'/></svg>",
+    "sourceIcon": "⚡",
+    "sourceBadge": "LAY® Native",
+    "sourceDesc": "Habilidades centrais para orquestração de IA, diagnóstico técnico, automação 3D e comunicação sintética Caveman.",
+    "categories": [
+      "design"
+    ],
+    "version": "refactored",
+    "commit": "content-",
+    "description": "Designs cinematic soundscapes, rhythmic audio cue maps, and tactile SFX placement for video productions and interactive interfaces: aligns audio cues precisely to music beat grids and transient peaks, assigns single authentic acoustic textures per key visual impact (curated from high-fidelity libraries such as LAY Dark Luxury Sound Library), adheres to project-configurable loudness standards (web, institutional, or broadcast) with true peak control, zero DC offset, micro-fades, and mandates human perceptual listening reviews. Use this skill when: planning, placing, or refining sound effects, building audio cue sheets, mixing voice/music/SFX, or auditing audiovisual synchronization. Do NOT use this skill when: executing automated loudness analysis scripts (use verifying-video-quality-gates) or designing visual layouts (use directing-cinematic-motion).",
+    "kind": "skill"
+  },
+  {
     "id": "lay-designing-industrial-brutalist-interfaces",
     "name": "designing-industrial-brutalist-interfaces",
     "source": "leonxlnx--taste-skill",
@@ -653,6 +710,25 @@ window.LAY_SKILLS = [
     "version": "refactored",
     "commit": "content-",
     "description": "Designs clean editorial-style interfaces with a warm monochrome palette, typographic contrast, flat bento grids and muted pastels, without gradients or heavy shadows. Use this skill when: a minimalist, editorial or calm interface is requested. Do NOT use this skill when: the brief calls for expressive, high-tension or brutalist aesthetics (use elevating-frontend-taste or governing-anti-slop-aesthetics).",
+    "kind": "skill"
+  },
+  {
+    "id": "lay-directing-cinematic-motion",
+    "name": "directing-cinematic-motion",
+    "source": "local",
+    "author": "LAY® Core Ecosystem",
+    "sourceTitle": "LAY Core Skills",
+    "sourceUrl": "https://github.com/Lound-Angry-Young/LAY-Skills-Hub",
+    "sourceAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2307080b' stroke='%2300f0ff' stroke-width='4'/><path d='M55 15 L25 55 L48 55 L42 85 L75 45 L52 45 Z' fill='%2300f0ff'/></svg>",
+    "sourceIcon": "⚡",
+    "sourceBadge": "LAY® Native",
+    "sourceDesc": "Habilidades centrais para orquestração de IA, diagnóstico técnico, automação 3D e comunicação sintética Caveman.",
+    "categories": [
+      "design"
+    ],
+    "version": "refactored",
+    "commit": "content-",
+    "description": "Directs cinematic motion, scene transitions, and visual continuity for video compositions and animated brand interfaces: enforces continuous motion vectors (cut-the-curve), carrier elements across scene seams, physics-based acceleration on exits with sharp deceleration landings (4-8 frames), arrival via vector unmasking or slight oversize instead of raw opacity fades, and bans unmotivated crossfades or idle floating loops while supporting reduced-motion. Distinguishes strict physical continuity invariants from project-specific aesthetic pacing. Use this skill when: planning or directing scene transitions, motion continuity, animation timing, camera cuts, or choreography in video compositions or high-end UI animations. Do NOT use this skill when: authoring low-level GSAP tween code (use authoring-gsap-timelines) or checking rendered video artifacts (use verifying-video-quality-gates).",
     "kind": "skill"
   },
   {
@@ -2642,6 +2718,25 @@ window.LAY_SKILLS = [
     "version": "refactored",
     "commit": "content-",
     "description": "Verifies a copied or generated animated UI component against the project rules: local imports resolved, use client where hooks are used, reduced-motion handling present, at most one WebGL component per route, touch fallback for pointer-only effects, debug controls removed, license notice kept, and the project type-checks and builds. Use this skill when: an animated component was just added or generated and needs a compliance check before delivery. Do NOT use this skill when: choosing a component (use selecting-animated-ui-components), installing it (use integrating-external-ui-components) or running end-to-end browser tests (use automating-browser-tests).",
+    "kind": "skill"
+  },
+  {
+    "id": "lay-verifying-video-quality-gates",
+    "name": "verifying-video-quality-gates",
+    "source": "local",
+    "author": "LAY® Core Ecosystem",
+    "sourceTitle": "LAY Core Skills",
+    "sourceUrl": "https://github.com/Lound-Angry-Young/LAY-Skills-Hub",
+    "sourceAvatar": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2307080b' stroke='%2300f0ff' stroke-width='4'/><path d='M55 15 L25 55 L48 55 L42 85 L75 45 L52 45 Z' fill='%2300f0ff'/></svg>",
+    "sourceIcon": "⚡",
+    "sourceBadge": "LAY® Native",
+    "sourceDesc": "Habilidades centrais para orquestração de IA, diagnóstico técnico, automação 3D e comunicação sintética Caveman.",
+    "categories": [
+      "testes"
+    ],
+    "version": "refactored",
+    "commit": "content-",
+    "description": "Executes comprehensive post-render quality assurance gates (G0 to G5) on generated video files (MP4) and seekable animation templates: verifies render existence and duration (G0), viewport geometry and container margins against project budgets (G1), absence of black or frozen frames (G2), project-configurable audio loudness, peak compliance, and cue sync (G3), typographic hierarchy and anti-slop legibility (G4), and compiles frame contact sheets and high-resolution transition captures for human inspection (G5). Use this skill when: auditing, testing, or gating a rendered video file, validating HyperFrames export artifacts, verifying audio mix metrics, or compiling evidence sheets for artistic review. Do NOT use this skill when: testing React web components with Playwright (use automating-browser-tests) or designing sound cues (use designing-cinematic-audio).",
     "kind": "skill"
   }
 ];

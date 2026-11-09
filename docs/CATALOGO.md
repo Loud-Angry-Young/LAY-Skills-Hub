@@ -31,6 +31,9 @@ Gerado por `python scripts/skill_hub.py catalog`. Skills refatoradas e validadas
 | `lay-selecting-creative-libraries` | [selecting-creative-libraries](../refactored_skills/creative-3d/selecting-creative-libraries/SKILL.md) | creative-3d | refactored |
 | `lay-bridging-antigravity-cli` | [bridging-antigravity-cli](../refactored_skills/design/bridging-antigravity-cli/SKILL.md) | design | refactored |
 | `lay-consulting-design-references` | [consulting-design-references](../refactored_skills/design/consulting-design-references/SKILL.md) | design | refactored |
+| `lay-crafting-explainer-journeys` | [crafting-explainer-journeys](../refactored_skills/design/crafting-explainer-journeys/SKILL.md) | design | refactored |
+| `lay-designing-cinematic-audio` | [designing-cinematic-audio](../refactored_skills/design/designing-cinematic-audio/SKILL.md) | design | refactored |
+| `lay-directing-cinematic-motion` | [directing-cinematic-motion](../refactored_skills/design/directing-cinematic-motion/SKILL.md) | design | refactored |
 | `lay-generating-brandkit-identities` | [generating-brandkit-identities](../refactored_skills/design/generating-brandkit-identities/SKILL.md) | design | refactored |
 | `lay-generating-mobile-ui-mockups` | [generating-mobile-ui-mockups](../refactored_skills/design/generating-mobile-ui-mockups/SKILL.md) | design | refactored |
 | `lay-generating-web-ui-references` | [generating-web-ui-references](../refactored_skills/design/generating-web-ui-references/SKILL.md) | design | refactored |
@@ -40,6 +43,7 @@ Gerado por `python scripts/skill_hub.py catalog`. Skills refatoradas e validadas
 | `lay-applying-legacy-design-taste` | [applying-legacy-design-taste](../refactored_skills/frontend/applying-legacy-design-taste/SKILL.md) | frontend | refactored |
 | `lay-architecting-react-composition` | [architecting-react-composition](../refactored_skills/frontend/architecting-react-composition/SKILL.md) | frontend | refactored |
 | `lay-auditing-web-design-guidelines` | [auditing-web-design-guidelines](../refactored_skills/frontend/auditing-web-design-guidelines/SKILL.md) | frontend | refactored |
+| `lay-authoring-gsap-timelines` | [authoring-gsap-timelines](../refactored_skills/frontend/authoring-gsap-timelines/SKILL.md) | frontend | refactored |
 | `lay-authoring-stitch-design-systems` | [authoring-stitch-design-systems](../refactored_skills/frontend/authoring-stitch-design-systems/SKILL.md) | frontend | refactored |
 | `lay-building-react-native-interfaces` | [building-react-native-interfaces](../refactored_skills/frontend/building-react-native-interfaces/SKILL.md) | frontend | refactored |
 | `lay-clarifying-screen-requirements` | [clarifying-screen-requirements](../refactored_skills/frontend/clarifying-screen-requirements/SKILL.md) | frontend | refactored |
@@ -76,6 +80,7 @@ Gerado por `python scripts/skill_hub.py catalog`. Skills refatoradas e validadas
 | `lay-testing-in-browser-with-devtools` | [testing-in-browser-with-devtools](../refactored_skills/qa/testing-in-browser-with-devtools/SKILL.md) | qa | refactored |
 | `lay-validating-green-release-gates` | [validating-green-release-gates](../refactored_skills/qa/validating-green-release-gates/SKILL.md) | qa | refactored |
 | `lay-verifying-animated-component-compliance` | [verifying-animated-component-compliance](../refactored_skills/qa/verifying-animated-component-compliance/SKILL.md) | qa | refactored |
+| `lay-verifying-video-quality-gates` | [verifying-video-quality-gates](../refactored_skills/qa/verifying-video-quality-gates/SKILL.md) | qa | refactored |
 
 ## contexto
 
