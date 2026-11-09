@@ -1,12 +1,12 @@
 ---
 name: lay-frontend
-description: "Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), componentes animados dos registros Pixel-Perfect e Componentry (escolha por custo, instalação e esclarecimento de requisitos antes de gerar telas), direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout ou animação de interface. Não use para: backend, APIs ou infraestrutura."
+description: "Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), arquitetura de timelines GSAP determinísticas e pausadas (HyperFrames), componentes animados dos registros Pixel-Perfect e Componentry, direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface ou autoria de timelines GSAP determinísticas. Não use para: backend, APIs ou infraestrutura."
 tools: Read, Grep, Glob, Bash, Edit, Write
 ---
 
 # lay-frontend
 
-Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), componentes animados dos registros Pixel-Perfect e Componentry (escolha por custo, instalação e esclarecimento de requisitos antes de gerar telas), direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout ou animação de interface. Não use para: backend, APIs ou infraestrutura.
+Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), arquitetura de timelines GSAP determinísticas e pausadas (HyperFrames), componentes animados dos registros Pixel-Perfect e Componentry, direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface ou autoria de timelines GSAP determinísticas. Não use para: backend, APIs ou infraestrutura.
 
 ## Skills do domínio
 
@@ -22,6 +22,8 @@ Abra o SKILL.md original de uma skill só quando a tarefa bater com a descriçã
   Provides React composition patterns that scale: compound components, render props, context providers and React 19 API changes, replacing boolean prop proliferation with flexible, reusable component APIs. Use this skill when: refactoring com
 - `auditing-web-design-guidelines`: `refactored_skills/frontend/auditing-web-design-guidelines/SKILL.md`
   Reviews UI code for Web Interface Guidelines compliance, checking accessibility, design and UX against best practices. Use this skill when: asked to review my UI, check accessibility, audit design or UX, or check a site against best practic
+- `authoring-gsap-timelines`: `refactored_skills/frontend/authoring-gsap-timelines/SKILL.md`
+  Authors robust, high-performance, and deterministic GSAP timelines and tweens for seekable video rendering engines (HyperFrames) and responsive web interfaces: enforces paused deterministic timelines, strict transform and opacity animations
 - `authoring-stitch-design-systems`: `refactored_skills/frontend/authoring-stitch-design-systems/SKILL.md`
   Generates semantic DESIGN.md files for Google Stitch that enforce premium, anti-generic UI standards: strict typography, calibrated color, asymmetric layouts, perpetual micro-motion and hardware-accelerated performance. Use this skill when:
 - `building-react-native-interfaces`: `refactored_skills/frontend/building-react-native-interfaces/SKILL.md`

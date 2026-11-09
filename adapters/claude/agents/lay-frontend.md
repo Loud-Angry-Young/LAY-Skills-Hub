@@ -31,6 +31,8 @@ Abra o SKILL.md original de uma skill só quando a tarefa corresponder à sua de
   Audita o acabamento visual de interfaces LAY: alinhamento óptico, contraste WCAG AA com a paleta da marca, estados interativos completos, foco por teclado e animações performáticas. Use this skill when: revisar uma tela ou componente recém-
 - `auditing-web-design-guidelines`: `{{LAY_RUNTIME_DIR}}/refactored_skills/frontend/auditing-web-design-guidelines/SKILL.md`
   Reviews UI code for Web Interface Guidelines compliance, checking accessibility, design and UX against best practices. Use this skill when: asked to review my UI, check accessibility, audit design or UX, or check a site against best practic
+- `authoring-gsap-timelines`: `{{LAY_RUNTIME_DIR}}/refactored_skills/frontend/authoring-gsap-timelines/SKILL.md`
+  Authors robust, high-performance, and deterministic GSAP timelines and tweens for seekable video rendering engines (HyperFrames) and responsive web interfaces: enforces paused deterministic timelines, strict transform and opacity animations
 - `authoring-stitch-design-systems`: `{{LAY_RUNTIME_DIR}}/refactored_skills/frontend/authoring-stitch-design-systems/SKILL.md`
   Generates semantic DESIGN.md files for Google Stitch that enforce premium, anti-generic UI standards: strict typography, calibrated color, asymmetric layouts, perpetual micro-motion and hardware-accelerated performance. Use this skill when:
 - `building-react-native-interfaces`: `{{LAY_RUNTIME_DIR}}/refactored_skills/frontend/building-react-native-interfaces/SKILL.md`

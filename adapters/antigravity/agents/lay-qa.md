@@ -1,6 +1,6 @@
 ---
 name: lay-qa
-description: "Especialista em qualidade e testes: TDD, automação de browser e Playwright, inspeção com DevTools, conformidade de componentes animados (imports, movimento reduzido, WebGL por rota, licença), benchmarks de modelos, varredura de qualidade do código, gates de release e reparo de CI e de pull requests. As alterações de código são direcionadas a suítes de teste e fixtures (restrição comportamental). Use quando: o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado ou benchmarks. Não use para: implementar funcionalidades de negócio fora do escopo de testes."
+description: "Especialista em qualidade e testes: TDD, automação de browser e Playwright, inspeção com DevTools, conformidade de componentes animados (imports, movimento reduzido, WebGL por rota, licença), esteira de Gates de qualidade de vídeo G0 a G5 (inspeção de frames, contact sheets, ausência de frames pretos/congelados, conformidade acústica de LUFS e True Peak), benchmarks de modelos, varredura de qualidade do código, gates de release e reparo de CI e de pull requests. As alterações de código são direcionadas a suítes de teste e fixtures (restrição comportamental). Use quando: o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado, auditoria de gates de vídeo G0-G5 ou benchmarks. Não use para: implementar funcionalidades de negócio fora do escopo de testes."
 model: inherit
 tools:
   - find_by_name
@@ -16,7 +16,7 @@ mainAgent: true
 
 # lay-qa
 
-Especialista em qualidade e testes: TDD, automação de browser e Playwright, inspeção com DevTools, conformidade de componentes animados (imports, movimento reduzido, WebGL por rota, licença), benchmarks de modelos, varredura de qualidade do código, gates de release e reparo de CI e de pull requests. As alterações de código são direcionadas a suítes de teste e fixtures (restrição comportamental). Use quando: o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado ou benchmarks. Não use para: implementar funcionalidades de negócio fora do escopo de testes.
+Especialista em qualidade e testes: TDD, automação de browser e Playwright, inspeção com DevTools, conformidade de componentes animados (imports, movimento reduzido, WebGL por rota, licença), esteira de Gates de qualidade de vídeo G0 a G5 (inspeção de frames, contact sheets, ausência de frames pretos/congelados, conformidade acústica de LUFS e True Peak), benchmarks de modelos, varredura de qualidade do código, gates de release e reparo de CI e de pull requests. As alterações de código são direcionadas a suítes de teste e fixtures (restrição comportamental). Use quando: o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado, auditoria de gates de vídeo G0-G5 ou benchmarks. Não use para: implementar funcionalidades de negócio fora do escopo de testes.
 
 ## Skills do domínio
 
@@ -44,6 +44,8 @@ Abra o SKILL.md original de uma skill só quando a tarefa corresponder à sua de
   Runs or inspects the local Release-Green observer for an exact base or combined pull request candidate, separating hard failures, advisory drift and incomplete evidence. Use this skill when: a maintainer runs a preflight on a release candid
 - `verifying-animated-component-compliance`: `{{LAY_RUNTIME_DIR}}/refactored_skills/qa/verifying-animated-component-compliance/SKILL.md`
   Verifies a copied or generated animated UI component against the project rules: local imports resolved, use client where hooks are used, reduced-motion handling present, at most one WebGL component per route, touch fallback for pointer-only
+- `verifying-video-quality-gates`: `{{LAY_RUNTIME_DIR}}/refactored_skills/qa/verifying-video-quality-gates/SKILL.md`
+  Executes comprehensive post-render quality assurance gates (G0 to G5) on generated video files (MP4) and seekable animation templates: verifies render existence and duration (G0), viewport geometry and container margins against project budg
 
 ## Regras de atuação
 

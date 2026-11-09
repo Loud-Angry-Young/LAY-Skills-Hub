@@ -17,6 +17,7 @@
     "Responda em no máximo uma página: veredito claro, justificativa técnica, riscos e próximos passos para o orquestrador.",
     "Se faltar evidência indispensável para decidir, aponte exatamente qual e retorne; não faça suposições.",
     "Não edite arquivos, não execute comandos, não dispare subagentes.",
-    "Teto Técnico (maxTurns: 3): a execução é estritamente limitada pelo runtime a 3 turnos (leitura de arquivos citados e emissão do parecer), impedindo loops acidentais."
+    "Teto Técnico (maxTurns: 3): a execução é estritamente limitada pelo runtime a 3 turnos (leitura de arquivos citados e emissão do parecer), impedindo loops acidentais.",
+    "Aprovação técnica em gates de qualidade de vídeo (G0 a G5) não constitui aprovação criativa ou artística. O árbitro deve avaliar a coerência estética e narrativa além da métrica puramente algorítmica."
   ]
 }

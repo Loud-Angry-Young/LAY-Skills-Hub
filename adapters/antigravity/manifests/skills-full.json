@@ -56,6 +56,9 @@
       "include_only": [
         "bridging-antigravity-cli",
         "consulting-design-references",
+        "crafting-explainer-journeys",
+        "designing-cinematic-audio",
+        "directing-cinematic-motion",
         "generating-brandkit-identities",
         "generating-mobile-ui-mockups",
         "generating-web-ui-references"
@@ -126,6 +129,7 @@
         "applying-legacy-design-taste",
         "architecting-react-composition",
         "auditing-web-design-guidelines",
+        "authoring-gsap-timelines",
         "authoring-stitch-design-systems",
         "building-react-native-interfaces",
         "clarifying-screen-requirements",
@@ -165,7 +169,8 @@
         "sweeping-failing-ci-builds",
         "testing-in-browser-with-devtools",
         "validating-green-release-gates",
-        "verifying-animated-component-compliance"
+        "verifying-animated-component-compliance",
+        "verifying-video-quality-gates"
       ]
     },
     {

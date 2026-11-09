@@ -11,7 +11,7 @@
     {
       "dominio": "frontend",
       "nome": "lay-frontend",
-      "descricao": "Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), componentes animados dos registros Pixel-Perfect e Componentry (escolha por custo, instalação e esclarecimento de requisitos antes de gerar telas), direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout ou animação de interface. Não use para: backend, APIs ou infraestrutura.",
+      "descricao": "Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), arquitetura de timelines GSAP determinísticas e pausadas (HyperFrames), componentes animados dos registros Pixel-Perfect e Componentry, direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface ou autoria de timelines GSAP determinísticas. Não use para: backend, APIs ou infraestrutura.",
       "ferramentas": ["Read", "Grep", "Glob", "Bash", "Edit", "Write"]
     },
     {
@@ -35,7 +35,7 @@
     {
       "dominio": "qa",
       "nome": "lay-qa",
-      "descricao": "Especialista em qualidade e testes: TDD, automação de browser e Playwright, inspeção com DevTools, conformidade de componentes animados (imports, movimento reduzido, WebGL por rota, licença), benchmarks de modelos, varredura de qualidade do código, gates de release e reparo de CI e de pull requests. As alterações de código são direcionadas a suítes de teste e fixtures (restrição comportamental). Use quando: o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado ou benchmarks. Não use para: implementar funcionalidades de negócio fora do escopo de testes.",
+      "descricao": "Especialista em qualidade e testes: TDD, automação de browser e Playwright, inspeção com DevTools, conformidade de componentes animados (imports, movimento reduzido, WebGL por rota, licença), esteira de Gates de qualidade de vídeo G0 a G5 (inspeção de frames, contact sheets, ausência de frames pretos/congelados, conformidade acústica de LUFS e True Peak), benchmarks de modelos, varredura de qualidade do código, gates de release e reparo de CI e de pull requests. As alterações de código são direcionadas a suítes de teste e fixtures (restrição comportamental). Use quando: o pedido envolver testes, cobertura, falhas de CI, validação antes de merge, conferência de componente animado, auditoria de gates de vídeo G0-G5 ou benchmarks. Não use para: implementar funcionalidades de negócio fora do escopo de testes.",
       "ferramentas": ["Read", "Grep", "Glob", "Bash", "Edit", "Write"]
     },
     {
@@ -59,7 +59,7 @@
     {
       "dominio": "design",
       "nome": "lay-design",
-      "descricao": "Especialista em design visual: geração de brandkit, mockups de telas de celular e web, referências de seções de site e consulta de sistemas de design, e geração de imagens, ícones, favicons e vídeos pelo Antigravity CLI (OAuth) com revisão adversária somente leitura de diffs. Use quando: o pedido envolver identidade visual, moodboard, mockups, geração de assets visuais (imagem/vídeo) ou referências de design antes de implementar. Não use para: escrever código de interface (use lay-frontend).",
+      "descricao": "Especialista em design visual e direção de movimento: geração de brandkit, mockups de telas de celular e web, referências de seções de site e consulta de sistemas de design, geração de assets visuais e vídeos, direção de movimento cinematográfico (vetores contínuos, aceleração física e desmascaramento), explainer journeys espaciais em tomada única e curadoria de sound design em beat grid. Use quando: o pedido envolver identidade visual, moodboard, mockups, direção de movimento, storytelling de vídeo, sound design ou referências de design antes de implementar. Não use para: escrever código de interface ou timelines GSAP (use lay-frontend).",
       "ferramentas": ["Read", "Grep", "Glob", "Bash", "Edit", "Write"]
     },
     {

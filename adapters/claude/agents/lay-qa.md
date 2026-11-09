@@ -35,6 +35,8 @@ Abra o SKILL.md original de uma skill só quando a tarefa corresponder à sua de
   Runs or inspects the local Release-Green observer for an exact base or combined pull request candidate, separating hard failures, advisory drift and incomplete evidence. Use this skill when: a maintainer runs a preflight on a release candid
 - `verifying-animated-component-compliance`: `{{LAY_RUNTIME_DIR}}/refactored_skills/qa/verifying-animated-component-compliance/SKILL.md`
   Verifies a copied or generated animated UI component against the project rules: local imports resolved, use client where hooks are used, reduced-motion handling present, at most one WebGL component per route, touch fallback for pointer-only
+- `verifying-video-quality-gates`: `{{LAY_RUNTIME_DIR}}/refactored_skills/qa/verifying-video-quality-gates/SKILL.md`
+  Executes comprehensive post-render quality assurance gates (G0 to G5) on generated video files (MP4) and seekable animation templates: verifies render existence and duration (G0), viewport geometry and container margins against project budg
 
 ## Regras de atuação
 
