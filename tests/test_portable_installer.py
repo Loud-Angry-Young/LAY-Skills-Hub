@@ -55,7 +55,7 @@ class PortableInstallerSecurityTests(unittest.TestCase):
         self.assertEqual(len(created_items), 0, f"Dry-run criou arquivos inesperados: {created_items}")
 
     def test_02_public_install_count(self):
-        """Instalação pública provisiona exatamente 138 skills e remove blocos privados."""
+        """Instalação pública provisiona exatamente 143 skills e remove blocos privados."""
         hub.install(
             home=self.mock_home,
             agents=['claude', 'codex', 'antigravity'],
@@ -67,7 +67,7 @@ class PortableInstallerSecurityTests(unittest.TestCase):
         installed_json = self.mock_home / '.lay-skills/runtime/catalog/installed.json'
         self.assertTrue(installed_json.exists())
         data = json.loads(installed_json.read_text(encoding='utf-8'))
-        self.assertEqual(len(data['skills']), 138)
+        self.assertEqual(len(data['skills']), 143)
         self.assertEqual(data['mode'], 'public')
 
         claude_agents_dir = self.mock_home / '.claude/agents'
@@ -106,7 +106,7 @@ class PortableInstallerSecurityTests(unittest.TestCase):
         installed_json = self.mock_home / '.lay-skills/runtime/catalog/installed.json'
         self.assertTrue(installed_json.exists())
         data = json.loads(installed_json.read_text(encoding='utf-8'))
-        self.assertEqual(len(data['skills']), 139)
+        self.assertEqual(len(data['skills']), 144)
         self.assertEqual(data['mode'], 'complete')
 
         if os.name == 'nt':
@@ -275,7 +275,7 @@ class PortableInstallerSecurityTests(unittest.TestCase):
 
 
     def test_12_antigravity_manifest_and_persistent_agents(self):
-        """Valida manifesto skills.json (138 skills) e os 12 agentes persistentes Antigravity."""
+        """Valida manifesto skills.json (143 skills) e os 12 agentes persistentes Antigravity."""
         hub.install(
             home=self.mock_home,
             agents=['antigravity'],
@@ -299,7 +299,7 @@ class PortableInstallerSecurityTests(unittest.TestCase):
             self.assertTrue(Path(p_str).exists(), f"Caminho do manifesto não existe no host: {p_str}")
             total_skills += len(entry.get('include_only', []))
 
-        self.assertEqual(total_skills, 138, "Manifesto público Antigravity deve conter exatamente 138 skills")
+        self.assertEqual(total_skills, 143, "Manifesto público Antigravity deve conter exatamente 143 skills")
 
         # 2. 12 Subagentes persistentes ~/.gemini/config/agents/*.md
         agents_dir = self.mock_home / '.gemini/config/agents'
@@ -359,7 +359,7 @@ class PortableInstallerSecurityTests(unittest.TestCase):
         manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
         self.assertEqual(len(manifest['entries']), 1)
         self.assertTrue(manifest['entries'][0]['path'].endswith('/frontend'))
-        self.assertEqual(len(manifest['entries'][0]['include_only']), 22)
+        self.assertEqual(len(manifest['entries'][0]['include_only']), 23)
 
 
     def test_14_antigravity_collision_and_modification_protection(self):

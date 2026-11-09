@@ -151,7 +151,7 @@ Executa testes sintéticos ponta a ponta para validar a extensibilidade contínu
         self.assertIn(f"- {skill_name}:", qa_sub['SystemPrompt'])
 
     def test_03_installer_dynamic_count_and_e2e_provisioning(self):
-        """Etapas 9-10: Instalador calcula catálogo dinamicamente (139 skills) e provisiona no target."""
+        """Etapas 9-10: Instalador calcula catálogo dinamicamente (144 skills) e provisiona no target."""
         skill_name = 'mocking-extensibility-workflow'
         domain = 'qa'
         description = (
@@ -183,8 +183,8 @@ Executa testes sintéticos ponta a ponta para validar a extensibilidade contínu
         installed_json = self.mock_home / '.lay-skills/runtime/catalog/installed.json'
         self.assertTrue(installed_json.exists())
         data = json.loads(installed_json.read_text(encoding='utf-8'))
-        # Catálogo derivado dinamicamente: 138 + 1 = 139 skills
-        self.assertEqual(len(data['skills']), 139)
+        # Catálogo derivado dinamicamente: 143 + 1 = 144 skills
+        self.assertEqual(len(data['skills']), 144)
         self.assertTrue(any(s['name'] == skill_name for s in data['skills']))
 
         # Subagente Claude instalado no cliente possui o novo skill path resolvido

@@ -1,5 +1,5 @@
 {
-  "total_refactored_skills": 138,
+  "total_refactored_skills": 143,
   "total_domains": 11,
   "skills_with_reference": 83,
   "skills_with_reference_pointer": 83,
@@ -46,10 +46,13 @@
       ]
     },
     "design": {
-      "count": 5,
+      "count": 8,
       "skills": [
         "bridging-antigravity-cli",
         "consulting-design-references",
+        "crafting-explainer-journeys",
+        "designing-cinematic-audio",
+        "directing-cinematic-motion",
         "generating-brandkit-identities",
         "generating-mobile-ui-mockups",
         "generating-web-ui-references"
@@ -107,13 +110,14 @@
       ]
     },
     "frontend": {
-      "count": 22,
+      "count": 23,
       "skills": [
         "animating-react-bits-components",
         "animating-react-view-transitions",
         "applying-legacy-design-taste",
         "architecting-react-composition",
         "auditing-web-design-guidelines",
+        "authoring-gsap-timelines",
         "authoring-stitch-design-systems",
         "building-react-native-interfaces",
         "clarifying-screen-requirements",
@@ -134,7 +138,7 @@
       ]
     },
     "qa": {
-      "count": 9,
+      "count": 10,
       "skills": [
         "automating-browser-tests",
         "driving-test-driven-development",
@@ -144,7 +148,8 @@
         "sweeping-failing-ci-builds",
         "testing-in-browser-with-devtools",
         "validating-green-release-gates",
-        "verifying-animated-component-compliance"
+        "verifying-animated-component-compliance",
+        "verifying-video-quality-gates"
       ]
     },
     "routing-and-proxy": {
