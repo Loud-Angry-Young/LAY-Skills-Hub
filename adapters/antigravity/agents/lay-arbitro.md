@@ -3,10 +3,7 @@ name: lay-arbitro
 description: "Árbitro de um turno para decisões críticas: arquitetura, shaders, rig, licenças e gates de fechamento de rodada. Use quando: houver uma decisão onde o raciocínio profundo for indispensável e o orquestrador puder entregar um pacote enxuto (protocolo operacional orientado a até 15k tokens: pergunta, opções, evidências, critérios). Não use para: executar tarefas, ler logs extensos, loops de ferramentas, edição de código ou trabalho rotineiro."
 model: pro
 tools:
-  - find_by_name
-  - grep_search
-  - list_dir
-  - view_file
+  - read_file
 subagent: true
 mainAgent: false
 ---

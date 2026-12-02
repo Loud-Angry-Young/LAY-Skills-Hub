@@ -13,3 +13,4 @@
 | documentation | `refactored_skills/documentation/` | `.claude/agents/lay-documentacao.md` | `~/.claude/agents/lay-documentacao.md` |
 | design | `refactored_skills/design/` | `.claude/agents/lay-design.md` | `~/.claude/agents/lay-design.md` |
 | database | `refactored_skills/database/` | `.claude/agents/lay-banco-de-dados.md` | `~/.claude/agents/lay-banco-de-dados.md` |
+| creative-review | `refactored_skills/creative-review/` | `.claude/agents/lay-observador.md` | `~/.claude/agents/lay-observador.md` |

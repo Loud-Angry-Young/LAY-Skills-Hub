@@ -57,6 +57,10 @@
         },
         "delegation_reason": {
           "type": ["string", "null"]
+        },
+        "scope": {
+          "type": ["string", "null"],
+          "enum": ["lay", "cliente", null]
         }
       },
       "additionalProperties": false
@@ -82,6 +86,31 @@
         "acceptance_criteria": {
           "type": "array",
           "items": { "type": "string" }
+        },
+        "scope": {
+          "type": ["string", "null"],
+          "enum": ["lay", "cliente", null]
+        },
+        "project": {
+          "type": ["string", "null"]
+        },
+        "skill_trace": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "sources": {
+          "type": "array",
+          "items": { "type": ["string", "object"] }
+        },
+        "graphify": {
+          "type": ["object", "null"]
+        },
+        "context_volume": {
+          "type": ["object", "null"]
+        },
+        "suggested_commands": {
+          "type": "array",
+          "items": { "type": "string" }
         }
       },
       "additionalProperties": false
@@ -104,6 +133,43 @@
         "open_items": {
           "type": "array",
           "items": { "type": "string" }
+        },
+        "skill_trace": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "context_volume": {
+          "type": ["object", "null"]
+        },
+        "sources": {
+          "type": "array",
+          "items": { "type": ["string", "object"] }
+        },
+        "artistic_approval": {
+          "type": ["string", "null"],
+          "enum": ["pendente_humana", "aprovada_humana", "rejeitada_humana", "nao_aplicavel", null]
+        },
+        "human_reviewer": {
+          "type": ["string", "null"]
+        },
+        "review_kind": {
+          "type": ["string", "null"],
+          "enum": ["autorrevisao", "critica_independente", "validacao_deterministica", null]
+        },
+        "producer_session_id": {
+          "type": ["string", "null"]
+        },
+        "reviewer_session_id": {
+          "type": ["string", "null"]
+        },
+        "reviewer_agent": {
+          "type": ["string", "null"]
+        },
+        "ai_artistic_opinion": {
+          "type": ["string", "null"]
+        },
+        "coordinator_review_evidence": {
+          "type": ["object", "null"]
         }
       },
       "required": ["status", "summary"],
@@ -218,6 +284,39 @@
           }
         }
       },
+      "additionalProperties": false
+    },
+    "human_approval": {
+      "type": ["object", "null"],
+      "properties": {
+        "decision": {
+          "type": "string",
+          "enum": ["aprovada_humana", "rejeitada_humana"]
+        },
+        "human_reviewer": {
+          "type": "string",
+          "minLength": 2
+        },
+        "operator_confirmed": {
+          "type": "boolean",
+          "const": true
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reviewed_artifact_hashes": {
+          "type": "object"
+        },
+        "approval_origin": {
+          "type": "string",
+          "enum": ["interactive_tty", "verified_human_channel"]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": ["decision", "human_reviewer", "operator_confirmed", "timestamp", "reviewed_artifact_hashes", "approval_origin"],
       "additionalProperties": false
     }
   },

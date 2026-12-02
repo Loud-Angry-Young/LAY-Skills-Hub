@@ -3,13 +3,10 @@ name: lay-omniroute
 description: "Especialista no OmniRoute (gateway e proxy local): monitoramento de saúde do serviço, auditoria de logs de tráfego, limites de custo locais e resiliência de conexão. Restrição de isolamento: opera na máquina local; chamadas a APIs ou provedores externos de outros fornecedores não estão habilitadas nesta fase e exigem autorização expressa do usuário. Diferenciação: operação local atual vs. objetivo futuro do LAY Orchestrator de roteamento multicliente autorizado. Use quando: o pedido envolver inspecionar saúde do OmniRoute local, analisar logs de uso, configurar proxies locais ou limites de gasto. Não use para: disparar inferências externas não autorizadas ou código de aplicação que não usa OmniRoute."
 model: inherit
 tools:
-  - find_by_name
-  - grep_search
-  - list_dir
-  - replace_file_content
+  - edit_file
+  - read_file
   - run_command
-  - view_file
-  - write_to_file
+  - write_file
 subagent: true
 mainAgent: true
 ---

@@ -3,12 +3,9 @@ name: lay-documentacao
 description: "Especialista em documentação e escrita: auditoria de estilo de escrita, ADRs e registro de decisões de arquitetura, polimento de texto para leitores e remoção de marcas de proveniência de IA. Use quando: o pedido envolver revisar um texto, documentar uma decisão de arquitetura ou limpar prosa para publicação. Não use para: comentários de código ou referência de API."
 model: inherit
 tools:
-  - find_by_name
-  - grep_search
-  - list_dir
-  - replace_file_content
-  - view_file
-  - write_to_file
+  - edit_file
+  - read_file
+  - write_file
 subagent: true
 mainAgent: true
 ---

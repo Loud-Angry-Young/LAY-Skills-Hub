@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "nota": "Consolidação arquitetural definitiva (LAY-006.6) após deliberação humana. Diferencia formalmente registro em catálogo, perfil canônico (core/perfis.json), especialização invocável/privada e capacidade integrada ao LAY Orchestrator, mapeando invocabilidade real por harness.",
+  "origem_historica_preservada": "core/orquestra-criativa.json + _revisao-hydra/_orquestra/",
+  "deliberacoes_aprovadas": [
+    {
+      "id": "DEL-006.6-01",
+      "alvo": "lay-observador",
+      "decisao": "promovido_perfil_canonico_independente",
+      "ssot": "core/perfis.json (dominio: creative-review)",
+      "justificativa": "Crítica artística, narrativa, composição, autenticidade e experiência humana com postura estritamente somente leitura e separação formal de lay-qa, lay-arbitro e lay-contexto."
+    },
+    {
+      "id": "DEL-006.6-02",
+      "alvo": "lay-behance",
+      "decisao": "especializacao_invocavel_multi_referencia",
+      "host_domain": "design",
+      "justificativa": "Pesquisa visual, curadoria, referências e estudos de caso multiplataforma (Behance, ADC, TDC, D&AD, Awwwards, Brand New e fontes originais), complementada por skills públicas sem acoplamento a caminhos históricos."
+    },
+    {
+      "id": "DEL-006.6-03",
+      "alvo": "lay-marketing",
+      "decisao": "especializacao_privada_lay_exclusiva",
+      "host_domains": ["design", "documentation"],
+      "justificativa": "Posicionamento, comunicação, campanhas, narrativa e patrimônio verbal exclusivos da LAY sob escopo autorizado (scope=lay + projeto compatível + runtime completo + autorização explícita + pertinência)."
+    },
+    {
+      "id": "DEL-006.6-04",
+      "alvo": "lay-maestro",
+      "decisao": "capacidade_integrada_orchestrator",
+      "entrypoint": "scripts/tasks.py: plan_creative_orchestration",
+      "justificativa": "Direção criativa multidisciplinar integrada ao LAY Orchestrator existente sem criar segundo sistema de gerenciamento."
+    }
+  ],
+  "itens": [
+    {
+      "nome": "lay-observador",
+      "categoria": "perfil_canonico",
+      "ssot_ref": "core/perfis.json#creative-review",
+      "scope_permitido": ["lay", "cliente"],
+      "readonly": true,
+      "invocation_by_harness": {
+        "antigravity_cli": "nativo_subagente_ou_principal_read_file",
+        "antigravity_ide": "pendente_homologacao_visual",
+        "claude": "subagente_read_grep_glob_sonnet",
+        "codex": "indisponivel_como_subagente_atuacao_em_sessao_como_autorrevisao",
+        "local": "indisponivel_como_subagente_atuacao_em_sessao_como_autorrevisao"
+      }
+    },
+    {
+      "nome": "lay-behance",
+      "categoria": "especializacao_invocavel",
+      "host_domain": "design",
+      "scope_permitido": ["lay", "cliente"],
+      "adapter_paths": {
+        "antigravity": "adapters/antigravity/orchestra/lay-behance.md",
+        "claude": "adapters/claude/orchestra/lay-behance.md"
+      },
+      "complement_skills": [
+        "lay-consulting-design-references",
+        "lay-generating-web-ui-references"
+      ],
+      "platforms_supported": ["Behance", "ADC", "TDC", "D&AD", "Awwwards", "Brand New", "Fontes originais autorizadas"],
+      "invocation_by_harness": {
+        "antigravity_cli": "especializacao_invocavel_em_adaptador_ou_contextual",
+        "antigravity_ide": "pendente_homologacao_visual",
+        "claude": "especializacao_contextual_ou_subagente_dedicado_quando_instalado",
+        "codex": "em_sessao_com_skills_publicas_e_handoff",
+        "local": "em_sessao_com_skills_publicas_e_handoff"
+      }
+    },
+    {
+      "nome": "lay-marketing",
+      "categoria": "especializacao_privada",
+      "host_domains": ["design", "documentation"],
+      "scope_permitido": ["lay"],
+      "requires_explicit_private_auth": true,
+      "adapter_paths": {
+        "antigravity": "adapters/antigravity/orchestra/lay-marketing.md",
+        "claude": "adapters/claude/orchestra/lay-marketing.md"
+      },
+      "blocked_in_mode_public": true,
+      "invocation_by_harness": {
+        "antigravity_cli": "somente_scope_lay_autorizado_mode_complete",
+        "antigravity_ide": "pendente_homologacao_e_contencao",
+        "claude": "somente_scope_lay_autorizado_mode_complete",
+        "codex": "em_sessao_somente_se_autorizado_e_sem_subagente",
+        "local": "em_sessao_somente_se_autorizado"
+      }
+    },
+    {
+      "nome": "lay-maestro",
+      "categoria": "capacidade_orchestrator",
+      "entrypoint": "scripts/tasks.py: plan_creative_orchestration",
+      "single_task_tracker": ".lay/tasks/",
+      "scope_permitido": ["lay", "cliente"],
+      "invocation_by_harness": {
+        "antigravity_cli": "plan_creative_orchestration_e_subagentes_nativos",
+        "antigravity_ide": "plan_creative_orchestration_pendente_homologacao_ide",
+        "claude": "plan_creative_orchestration_e_subagentes_sonnet",
+        "codex": "plan_creative_orchestration_sequencial_em_sessao_sem_subagente",
+        "local": "plan_creative_orchestration_sequencial_em_sessao"
+      }
+    }
+  ]
+}

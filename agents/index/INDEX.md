@@ -11,5 +11,6 @@
 - documentation: 4 skills públicas, subagente `lay-documentacao`
 - design: 8 skills públicas, subagente `lay-design`
 - database: 5 skills públicas, subagente `lay-banco-de-dados`
+- creative-review: 0 skills públicas, subagente `lay-observador`
 
-Total: 143 skills públicas em 11 domínios.
+Total: 143 skills públicas em 12 domínios.

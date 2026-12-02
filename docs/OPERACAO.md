@@ -53,3 +53,25 @@ Os arquivos globais curtos orientam Codex, Claude e Antigravity a executar `star
 2. **Aplicação:** explícita, com `python scripts/skill_hub.py sync --apply` no repositório do hub. Só fast-forward limpo; alterações locais são preservadas.
 3. **Commit:** cada fonte atualizada vira um commit `chore(upstream): atualizar <fonte> para <sha7>`. O registro vai num commit próprio: `chore(registry): atualizar registro das fontes`.
 4. **Reflexo nos agentes:** depois, `python scripts/skill_hub.py install --agents all`.
+
+## Brief local de contexto estratégico
+
+`scripts/strategic_context.py` prepara um HANDOFF Markdown para revisão, sem
+alterar o Vault, criar tarefa ou abrir outro cliente. No escopo `lay`, use o
+`projeto` do índice estratégico do Vault (atualmente `design-dedsec`).
+
+```powershell
+python -B scripts/strategic_context.py --scope lay --project design-dedsec --vault $VaultLocal --domain design --task "Revisar formato editorial" --id C-02 --id RC-032 --id 04.01 --reference "Revista MAD" --skill lay-auditing-writing-guidelines --constraint "Preservar requisitos de impressão" --accept "Justificar o formato pelo uso"
+```
+
+Repita `--id` ou `--reference` para selecionar recortes com links para as notas.
+Use `--query "formato" --strategy-domain 04` para sugerir somente títulos
+candidatos. Abra ou selecione por ID os que forem pertinentes. `--domain`
+identifica o domínio técnico do HANDOFF. O resumo distingue deliberações
+humanas registradas, regras provisórias, decisões contextuais e referências.
+As regras obrigatórias para a tarefa entram pelas restrições autorizadas.
+
+Com `--scope cliente`, forneça o brief e, se pertinente, IDs explícitos de
+skills públicas. Esse escopo bloqueia a entrada do Vault estratégico e a
+seleção de skills privadas. A identidade do cliente é definida pelo projeto
+autorizado. A preparação de um brief local não aciona o handoff multicliente.

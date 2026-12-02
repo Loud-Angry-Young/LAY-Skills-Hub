@@ -49,7 +49,7 @@
 
 ## 🎯 Visão Geral
 
-O **LAY Skills Hub** é um ecossistema de alto nível projetado para abastecer assistentes de código e agentes autônomos (**Google Antigravity**, **OpenAI Codex** e **Claude Code**) com **138 habilidades públicas rigorosamente homologadas**, diretrizes contratuais de arquitetura e **12 subagentes Claude (11 especialistas + 1 árbitro)**.
+O **LAY Skills Hub** é um ecossistema de alto nível projetado para abastecer assistentes de código e agentes autônomos (**Google Antigravity**, **OpenAI Codex** e **Claude Code**) com **143 habilidades públicas rigorosamente homologadas**, diretrizes contratuais de arquitetura e **13 subagentes Claude (12 especialistas + 1 árbitro)**.
 
 Em vez de respostas genéricas e alucinações de código, o hub estabelece um protocolo disciplinado de engenharia:
 - **Contratos Arquiteturais Estritos:** Cada tarefa segue assinaturas de entrada/saída (Input/Output Signatures), etapas imperativas com tolerâncias explícitas (`[FRÁGIL]` vs `[FLEXÍVEL]`) e contingências obrigatórias (`On Failure`).
@@ -167,7 +167,7 @@ python scripts/skill_hub.py task complete task-427584d6 --summary "Modal refator
 
 ## 🤖 Subagentes Especialistas
 
-O ecossistema traz **12 subagentes Claude autônomos** (11 especialistas de domínio e 1 árbitro Opus). Cada perfil recebe somente o subconjunto de ferramentas que sua especialidade demanda.
+O ecossistema traz **13 subagentes Claude autônomos** (12 especialistas de domínio e 1 árbitro Opus). Cada perfil recebe somente o subconjunto de ferramentas que sua especialidade demanda.
 
 > [!IMPORTANT]
 > **Hierarquia de Camada Única (Single-Tier):** Subagentes **nunca invocam outros subagentes**. A sessão orquestradora principal recebe o briefing do usuário, delega a tarefa ao especialista adequado e consolida a entrega.
@@ -185,6 +185,7 @@ O ecossistema traz **12 subagentes Claude autônomos** (11 especialistas de dom�
 | `lay-documentacao` | `documentation` | Redação de Architecture Decision Records (ADRs), documentação técnica clara, polimento de prosa e higienização de marcas artificiais de IA. | Read, Grep, Glob, Edit, Write *(Sem Execução Bash)* |
 | `lay-design` | `design` | Criação de brandkits, identidade visual dark-tech/industrial brutalist, mockups e ponte de geração com o Antigravity CLI com revisão adversária. | Read, Grep, Glob, Bash, Edit, Write |
 | `lay-banco-de-dados` | `database` | Integridade e backups de bancos SQLite do OmniRoute, snapshots de segurança, recuperação de tabelas corrompidas e cache de inferência. | Read, Grep, Glob *(Somente Leitura Estrita)* |
+| `lay-observador` | `creative-review` | Crítica artística e revisão criativa independente: composição, narrativa, autenticidade, WCAG e experiência humana sem aprovação humana simulada. | Read, Grep, Glob *(Somente Leitura Estrita)* |
 | `lay-arbitro-opus` | `governance` | Mediação estática e desempate em impasses técnicos ou decisões de arquitetura conflitantes entre especialistas (máximo 3 turnos). | Read, Grep, Glob *(Somente Leitura — Modelo Opus)* |
 
 ### Como Invocar os Subagentes

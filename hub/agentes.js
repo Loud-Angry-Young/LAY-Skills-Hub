@@ -1,4 +1,4 @@
-// LAY SKILLS HUB - AGENTES GERADOS (11 ESPECIALISTAS)
+// LAY SKILLS HUB - AGENTES GERADOS (12 ESPECIALISTAS)
 window.LAY_AGENTES = [
   {
     "nome": "lay-3d",
@@ -93,16 +93,16 @@ window.LAY_AGENTES = [
     "nome": "lay-contexto",
     "dominio": "context",
     "categoria": "CONTEXTO & AGENTES",
-    "descricao": "Especialista em contexto e planejamento: descoberta de skills, engenharia de contexto, compressão de prompts e mensagens, pipelines de contexto RTK, grafos de conhecimento do projeto, entrevista de requisitos, quebra de tarefas e refinamento de ideias. Perfil estritamente somente-leitura: analisa código e grafos sem executar comandos de terminal nem alterar arquivos. Use quando: o pedido envolver entender um projeto por grafo, planejar tarefas, levantar requisitos, economizar contexto ou comprimir prompts. Não use para: executar comandos de terminal ou escrever código de funcionalidade.",
+    "descricao": "Especialista em contexto, planejamento e triagem estratégica somente-leitura: recuperação seletiva (strategic_context.py), descoberta enxuta de skills (skill_hub.py search), consulta condicional a Graphify só com cobertura comprovada, distinção de status (aprovado, provisório, histórico, proposto), separação estrita LAY vs cliente e handoffs rastreáveis. Analisa arquivos e grafos sem terminal nem escrita. Use quando: levantar requisitos, entender código por grafo coberto, planejar, selecionar skills ou montar handoff. Não use para: executar comandos de terminal ou alterar arquivos.",
     "ferramentas": [
       "Read",
       "Grep",
       "Glob"
     ],
-    "use_quando": "o pedido envolver entender um projeto por grafo, planejar tarefas, levantar requisitos, economizar contexto ou comprimir prompts",
-    "nao_use_para": "executar comandos de terminal ou escrever código de funcionalidade.",
-    "nao_use_para_completo": "executar comandos de terminal ou escrever código de funcionalidade.",
-    "resumo": "o pedido envolver entender um projeto por grafo, planejar tarefas, levantar requisitos, economizar",
+    "use_quando": "levantar requisitos, entender código por grafo coberto, planejar, selecionar skills ou montar handoff",
+    "nao_use_para": "executar comandos de terminal ou alterar arquivos.",
+    "nao_use_para_completo": "executar comandos de terminal ou alterar arquivos.",
+    "resumo": "levantar requisitos, entender código por grafo coberto, planejar, selecionar skills ou montar",
     "acesso": "Só leitura",
     "skills_ativas": 14,
     "skills": [
@@ -145,7 +145,7 @@ window.LAY_AGENTES = [
     "nome": "lay-design",
     "dominio": "design",
     "categoria": "DESIGN & UI/UX",
-    "descricao": "Especialista em design visual e direção de movimento: geração de brandkit, mockups de telas de celular e web, referências de seções de site e consulta de sistemas de design, geração de assets visuais e vídeos, direção de movimento cinematográfico (vetores contínuos, aceleração física e desmascaramento), explainer journeys espaciais em tomada única e curadoria de sound design em beat grid. Use quando: o pedido envolver identidade visual, moodboard, mockups, direção de movimento, storytelling de vídeo, sound design ou referências de design antes de implementar. Não use para: escrever código de interface ou timelines GSAP (use lay-frontend).",
+    "descricao": "Especialista em design criativo e direção artística: gramática composicional, design editorial, tipografia experimental, manipulação fotográfica, colagem/Pop Art, pixel art/estética computacional, materialidade e texturas, motion design narrativo, direção e síntese sonora autoral, brandkit, mockups e referências visuais autorais sem templates genéricos. Use quando: direção artística, composição editorial, identidade visual, colagem, som, motion narrativo, mockups ou assets antes de codar. Não use para: escrever código de interface (use lay-frontend).",
     "ferramentas": [
       "Read",
       "Grep",
@@ -154,10 +154,10 @@ window.LAY_AGENTES = [
       "Edit",
       "Write"
     ],
-    "use_quando": "o pedido envolver identidade visual, moodboard, mockups, direção de movimento, storytelling de vídeo, sound design ou referências de design antes de implementar",
-    "nao_use_para": "escrever código de interface ou timelines GSAP (use lay-frontend).",
-    "nao_use_para_completo": "escrever código de interface ou timelines GSAP (use lay-frontend).",
-    "resumo": "o pedido envolver identidade visual, moodboard, mockups, direção de movimento, storytelling",
+    "use_quando": "direção artística, composição editorial, identidade visual, colagem, som, motion narrativo, mockups ou assets antes de codar",
+    "nao_use_para": "escrever código de interface (use lay-frontend).",
+    "nao_use_para_completo": "escrever código de interface (use lay-frontend).",
+    "resumo": "direção artística, composição editorial, identidade visual, colagem, som, motion narrativo, mockups",
     "acesso": "Edita e roda comandos",
     "skills_ativas": 8,
     "skills": [
@@ -351,7 +351,7 @@ window.LAY_AGENTES = [
     "nome": "lay-frontend",
     "dominio": "frontend",
     "categoria": "DESIGN & UI/UX",
-    "descricao": "Especialista em frontend de produção: interfaces React e Next.js, componentes acessíveis, animações (GSAP, Lenis, view transitions, react-bits), arquitetura de timelines GSAP determinísticas e pausadas (HyperFrames), componentes animados dos registros Pixel-Perfect e Componentry, direção visual anti-slop, responsividade e redesign de sites existentes. Use quando: o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface ou autoria de timelines GSAP determinísticas. Não use para: backend, APIs ou infraestrutura.",
+    "descricao": "Especialista em engenharia de interfaces, interatividade e experiência humana: React e Next.js, componentes acessíveis WCAG, design systems, timelines determinísticas e narrativas (GSAP, Lenis, view transitions, react-bits, HyperFrames), responsividade e neutralidade em projetos de clientes (transfere método sem impor estética de marca externa). Use quando: criar ou revisar telas, UI interativa, componentes, layout, acessibilidade ou timelines GSAP. Não use para: backend, APIs ou infraestrutura.",
     "ferramentas": [
       "Read",
       "Grep",
@@ -360,10 +360,10 @@ window.LAY_AGENTES = [
       "Edit",
       "Write"
     ],
-    "use_quando": "o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface ou autoria de timelines GSAP determinísticas",
+    "use_quando": "criar ou revisar telas, UI interativa, componentes, layout, acessibilidade ou timelines GSAP",
     "nao_use_para": "backend, APIs ou infraestrutura.",
     "nao_use_para_completo": "backend, APIs ou infraestrutura.",
-    "resumo": "o pedido envolver criar ou revisar telas, componentes, landing pages, layout, animação de interface",
+    "resumo": "criar ou revisar telas, UI interativa, componentes, layout, acessibilidade ou timelines GSAP",
     "acesso": "Edita e roda comandos",
     "skills_ativas": 23,
     "skills": [
@@ -421,6 +421,36 @@ window.LAY_AGENTES = [
       "projeto": true,
       "projeto_caminho": ".claude/agents/lay-frontend.md",
       "global_caminho": "~/.claude/agents/lay-frontend.md"
+    }
+  },
+  {
+    "nome": "lay-observador",
+    "dominio": "creative-review",
+    "categoria": "DESIGN & UI/UX",
+    "descricao": "Especialista independente em crítica artística e revisão criativa somente-leitura: composição, direção artística, narrativa, autenticidade, legibilidade, contraste WCAG (>= 4.5:1) e experiência humana em 375px+. Separação estrita: não substitui lay-qa (testes/gates automatizados), lay-arbitro (impasse arquitetural em 1 turno) nem lay-contexto (AST/Graphify/handoffs). Emite parecer técnico-artístico consultivo sem conceder aprovação humana final nem escrever código ou rodar terminal. Use quando: revisar peças visuais, interfaces, narrativas, composição ou autenticidade antes da decisão humana. Não use para: editar arquivos, implementar código, rodar suítes de testes ou aprovar arte em nome do responsável humano.",
+    "ferramentas": [
+      "Read",
+      "Grep",
+      "Glob"
+    ],
+    "use_quando": "revisar peças visuais, interfaces, narrativas, composição ou autenticidade antes da decisão humana",
+    "nao_use_para": "editar arquivos, implementar código, rodar suítes de testes ou aprovar arte em nome do responsável humano.",
+    "nao_use_para_completo": "editar arquivos, implementar código, rodar suítes de testes ou aprovar arte em nome do responsável humano.",
+    "resumo": "revisar peças visuais, interfaces, narrativas, composição ou autenticidade antes da decisão humana",
+    "acesso": "Só leitura",
+    "skills_ativas": 0,
+    "skills": [],
+    "fontes_upstream": [],
+    "subagente_em": "Claude Code",
+    "clientes_com_skills": [
+      "Claude Code",
+      "Codex",
+      "Antigravity"
+    ],
+    "configurado": {
+      "projeto": true,
+      "projeto_caminho": ".claude/agents/lay-observador.md",
+      "global_caminho": "~/.claude/agents/lay-observador.md"
     }
   },
   {

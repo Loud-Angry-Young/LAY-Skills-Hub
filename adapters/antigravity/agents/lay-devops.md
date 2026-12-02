@@ -3,13 +3,10 @@ name: lay-devops
 description: "Especialista em entrega: convenções de commit, fluxo de branches e rebase, pipelines de CI, deploy contínuo, deploy na Vercel, rollouts graduais, prontidão de lançamento, releases semânticas e sincronização de dados em nuvem. Operações de alto impacto (force push, reset de git, deploys em produção) exigem autorização humana prévia. Use quando: o pedido envolver commits, branches, releases, tags, pipelines de CI/CD, deploy ou lançamento. Não use para: escrever testes ou código de funcionalidade."
 model: inherit
 tools:
-  - find_by_name
-  - grep_search
-  - list_dir
-  - replace_file_content
+  - edit_file
+  - read_file
   - run_command
-  - view_file
-  - write_to_file
+  - write_file
 subagent: true
 mainAgent: true
 ---

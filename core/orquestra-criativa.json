@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "nota": "Preserva as competências históricas dos 4 agentes extras da orquestra criativa sem exclusão automática e sem acoplamento obrigatório a _revisao-hydra/_orquestra/. Promoção, fusão ou arquivamento exigem aprovação humana explícita.",
+  "origem_historica_preservada": "03-Design-System-e-Marca/LAY - Design Branding/_revisao-hydra/_orquestra/",
+  "agentes": [
+    {
+      "nome": "lay-observador",
+      "classificacao_proposta": "perfil_canonico_especializado",
+      "decisao_humana_pendente": "Confirmar inclusão como 12º perfil especialista read-only (subagent: true, mainAgent: false) no SSOT",
+      "autonomia": "01_observador",
+      "dominio_relacionado": "design",
+      "escopo_permitido": ["lay", "cliente"],
+      "tools_antigravity": ["read_file"],
+      "tools_claude": ["Read", "Grep", "Glob"],
+      "subagent": true,
+      "mainAgent": false,
+      "competencias_preservadas": [
+        "Crítica independente de composição, direção artística, autenticidade, experiência humana, narrativa e qualidade visual",
+        "Verificação visual objetiva de capturas e telas (legibilidade, contraste WCAG >= 4.5:1, responsividade 375px, coerência de mensagem)",
+        "Separação estrita de lay-qa (testes/gates técnicos), lay-arbitro (impasse arquitetural 1 turno) e lay-contexto (triagem/grafos/handoffs)"
+      ],
+      "proibicoes": [
+        "Escrever, editar ou sugerir trechos de código",
+        "Executar comandos de terminal",
+        "Auto-aprovar qualidade artística sem revisão humana final quando aplicável"
+      ]
+    },
+    {
+      "nome": "lay-behance",
+      "classificacao_proposta": "especializacao_contextual_e_skill",
+      "decisao_humana_pendente": "Decidir entre manter como especialização contextual de lay-design / skill de curadoria ou perfil dedicado no SSOT",
+      "autonomia": "03_colaborador",
+      "dominio_relacionado": "design",
+      "escopo_permitido": ["lay", "cliente"],
+      "tools_antigravity": ["read_file", "edit_file", "write_file"],
+      "tools_claude": ["Read", "Grep", "Glob", "Edit", "Write"],
+      "subagent": true,
+      "mainAgent": false,
+      "competencias_preservadas": [
+        "Pesquisa e curadoria de referências de ponta (Behance, ADC, TDC, D&AD, Awwwards, Brand New e fontes originais autorizadas, sem limitar-se a uma plataforma)",
+        "Análise técnica de composição, tipografia, camadas, textura, tratamento de imagem e narrativa visual",
+        "Construção e planejamento de estudos de caso editoriais diferenciando inspiração, técnica reaproveitável e reprodução proibida"
+      ],
+      "proibicoes": [
+        "Copiar peças de terceiros",
+        "Escrever código de aplicação ou executar terminal",
+        "Impor DNA interno LAY em projetos scope=cliente"
+      ]
+    },
+    {
+      "nome": "lay-marketing",
+      "classificacao_proposta": "especializacao_contextual_e_skill_institucional",
+      "decisao_humana_pendente": "Decidir entre consolidar como skill privada + especialização contextual em design/documentation ou manter perfil dedicado para scope=lay",
+      "autonomia": "03_colaborador",
+      "dominio_relacionado": "design",
+      "escopo_permitido": ["lay"],
+      "tools_antigravity": ["read_file", "edit_file", "write_file"],
+      "tools_claude": ["Read", "Grep", "Glob", "Edit", "Write"],
+      "subagent": true,
+      "mainAgent": false,
+      "competencias_publicas": [
+        "Posicionamento institucional de marca autorizada, campanhas e universos editoriais",
+        "Uso seletivo e fiel de acervos verbais aprovados preservando redação original",
+        "Voz autoral com coerência cultural regional sem clichês, slogans curtos e CTAs claros"
+      ],
+      "competencias_preservadas": [
+        "Posicionamento institucional LAY® ('desenvolvedores criativos', 'LOUD, ANGRY AND YOUNG'), campanhas e universos editoriais (Domínio 05)",
+        "Uso seletivo e fiel do ACERVO-VERBAL-LAY preservando redação original",
+        "Voz autoral com brasilidade e contexto pernambucano sem folclore clichê, slogans curtos e CTAs claros"
+      ],
+      "proibicoes": [
+        "Inventar métricas, resultados comerciais ou aprovações humanas",
+        "Escrever código de aplicação",
+        "Atuar com acervo privado da LAY em scope=cliente"
+      ]
+    },
+    {
+      "nome": "lay-maestro",
+      "classificacao_proposta": "capacidade_orchestrator_sem_novo_tracker",
+      "decisao_humana_pendente": "Aprovar absorção do fluxo de direção criativa multidisciplinar pelo LAY Orchestrator (tasks.py: plan_creative_orchestration) aposentando lay-maestro.md ativo na Onda 5",
+      "autonomia": "03_colaborador",
+      "dominio_relacionado": "design",
+      "escopo_permitido": ["lay", "cliente"],
+      "tools_antigravity": ["read_file", "edit_file", "write_file"],
+      "tools_claude": ["Read", "Grep", "Glob", "Edit", "Write"],
+      "subagent": false,
+      "mainAgent": true,
+      "competencias_preservadas": [
+        "Direção criativa multidisciplinar (briefing -> referências/mensagem -> direção visual -> execução -> revisão -> crítica independente)",
+        "Coordenação enxuta com limite de rodadas internas e registro objetivo de decisões e dissensos"
+      ],
+      "proibicoes": [
+        "Criar sistema concorrente de gerenciamento de tarefas fora de .lay/tasks/",
+        "Presumir suporte nativo a subagentes em harnesses sem delegação (Codex/local)",
+        "Acoplamento a caminhos fixos ou pastas rígidas da orquestração legada"
+      ]
+    }
+  ]
+}

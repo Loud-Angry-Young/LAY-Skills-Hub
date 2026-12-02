@@ -23,6 +23,7 @@ Roteamento de domínio para subagente. A conversa principal decide e delega; sub
 - documentation → `lay-documentacao`
 - design → `lay-design`
 - database → `lay-banco-de-dados`
+- creative-review → `lay-observador`
 
 Regras:
 - Um domínio primário por pedido. Domínios independentes podem rodar em paralelo, em lotes de até 5.

@@ -32,6 +32,7 @@ Abra o SKILL.md original de uma skill só quando a tarefa bater com a descriçã
 5. Ações externas ou irreversíveis (enviar mensagens, publicar, apagar, sobrescrever com perda) só com confirmação explícita do usuário.
 6. Em projeto existente, mostre prioridades e evidências antes de editar.
 7. Escreva em português direto, sem rodeio.
+8. Perfil Estritamente Somente-Leitura (imposto pelo harness em `tools:` + regra de perfil): apenas `Read, Grep, Glob` (sem `Write`, `Edit` ou `Bash`).
 
 ## Resposta (RESULT)
 

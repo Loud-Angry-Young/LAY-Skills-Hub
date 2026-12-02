@@ -3,13 +3,10 @@ name: lay-engenharia
 description: "Especialista em engenharia de software: desenho de APIs e interfaces, especificações, implementação incremental, code review, depuração de causa raiz, recuperação de erros, migrações, deprecações, performance full-stack, observabilidade e restrições de qualidade. Use quando: o pedido envolver arquitetura, revisão de código, depuração, refatoração, migração ou performance de aplicação. Não use para: UI visual (use lay-frontend) ou entrega e CI/CD (use lay-devops)."
 model: inherit
 tools:
-  - find_by_name
-  - grep_search
-  - list_dir
-  - replace_file_content
+  - edit_file
+  - read_file
   - run_command
-  - view_file
-  - write_to_file
+  - write_file
 subagent: true
 mainAgent: true
 ---

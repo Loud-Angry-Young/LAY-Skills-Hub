@@ -109,9 +109,16 @@ Compatibilidade estrita com os contratos canônicos do ecossistema:
 - `artifacts`: caminhos relativos ao workspace dos arquivos produzidos ou modificados.
 - `open_items`: lista de pendências residuais ou decisões em aberto.
 
-#### Validações Físicas de Segurança
-- **Existência no Disco:** Todo arquivo declarado em `artifacts` deve existir fisicamente ao registrar a conclusão.
-- **Proteção contra Path Traversal:** Tentativas de escape do workspace (ex: `../arquivo.txt` ou caminhos absolutos como `C:/Windows/...`) são interceptadas e causam rejeição imediata da conclusão.
+#### Validações Físicas de Segurança e Rastreabilidade (Onda 2)
+- **Existência e Confinamento:** Todo artefato declarado em `artifacts` deve existir fisicamente (quando `success`) e passar por checagem de segmentos contra traversal `..`, caminhos UNC, symlinks e junctions NTFS.
+- **Separação de Evidências (Onda 4):** O contrato distingue explicitamente integridade física do artefato (`sha256` em disco via `assess_result_evidences`), comprovação técnica da aplicação de skill (`skill_trace` com `state="validada"`, `path`, `sha256`, `acceptance_criteria` e `evidences`) e aprovação artística humana (`artistic_approval`: `pendente_humana` por padrão em domínios criativos; `aprovada_humana` exige `human_reviewer` nominal).
+- **Resolução Inequívoca de Executáveis e Scripts (`validate_suggested_command`):** Comandos sugeridos em `HANDOFF` verificam executável real (`shutil.which` / `sys.executable`), existência e ausência de symlinks no script confiável (`scripts/{skill_hub,strategic_context}.py`, rejeitando basename isolado) e nunca executam shell automaticamente.
+- **Rastreabilidade por Skill (`skill_trace`):** Registra estado por skill (`disponivel`, `selecionada`, `lida`, `aplicada`, `validada`, `nao_comprovada`, `desconhecida`) com `path`, `sha256`, `acceptance_criteria` e `evidences`; `selecionada` nunca implica `aplicada` e `validada` é rejeitada sem evidência e âncora verificável.
+- **Orquestração Criativa Integrada (Onda 4):** `prepare_orchestrator_context` (`skill_hub.py task prepare-context`) conecta `select_creative_skills` ao preparo contextual; `plan_creative_orchestration` (`skill_hub.py task plan-creative`) estrutura a direção multidisciplinar (`lay-maestro` + papéis `lay-observador`, `lay-behance`, `lay-marketing` em `core/orquestra-criativa.json`) exclusivamente sobre `.lay/tasks/`, respeitando `CLIENT_DELEGATION_SUPPORT`.
+- **Isolamento Coordenado (`lay` vs `cliente`, sem declarar isolamento físico sob `read_file` irrestrito):** O coordenador tem precedência absoluta sobre o escopo declarado pelo agente, bloqueia Vault/catálogo privado em `scope=cliente` em `context`, `sources`, `skill_trace` e demais campos, não trata ausência de `--add-dir` como garantia física quando o harness permite leitura externa, e valida executáveis, scripts e argumentos de comandos sugeridos em `HANDOFF` contra o repositório confiável sem executá-los em shell.
+- **Evidência de Skills (`validada`):** Critérios de aceite ou afirmações textuais isoladas não comprovam aplicação; o estado `validada` exige caminho verificável no workspace (ou `path` + `sha256`) e evidências objetivas.
+- **Autonomia e Ferramentas do Harness:** `manage_task` e `send_message` injetados pelo runtime do harness não autorizam delegação ou escrita indireta por perfis observadores (`READONLY_SPECIALISTS`); promoções exigem roteamento e autorização no coordenador.
+- **Contexto e HUDs:** `#00F0FF` permanece válido em HUDs existentes sem integrar a paleta institucional D9; volume de contexto é medido em bytes e linhas reais.
 
 ---
 
